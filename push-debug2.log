@@ -1,0 +1,21 @@
+﻿git.exe : Pushing to https://github.com/botmarkes/appai.git
+No linha:1 caractere:117
++ ... ative A.I'; & 'C:\Program Files\Git\cmd\git.exe' push origin main:mai ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Pushing to http...arkes/appai.git 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Uploading LFS objects: 100% (72/72), 326 MB | 0 B/s, done.
+POST git-receive-pack (chunked)
+remote: error: Trace: 
+b38e7f84d484059e187d26749af0356610ddf67d226e1bc67147ea361f561fdf        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File resources/app.asar is 184.33 MB; this exceeds GitHub's 
+file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File 
+Storage - https://git-lfs.github.com.        
+To https://github.com/botmarkes/appai.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/botmarkes/appai.git'
+EXIT:1

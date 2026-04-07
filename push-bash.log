@@ -1,0 +1,9 @@
+Uploading LFS objects: 100% (72/72), 326 MB | 0 B/s, done.
+remote: error: Trace: 99201502a056618668cada2d2ce3eeb645d26370a48b511744ad393dd92482fb        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File resources/app.asar is 184.33 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+To https://github.com/botmarkes/appai.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/botmarkes/appai.git'
+EXIT:1

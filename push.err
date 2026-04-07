@@ -1,0 +1,113 @@
+03:24:59.641512 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/bin
+03:24:59.658243 git.c:502               trace: built-in: git push origin main
+03:24:59.662277 run-command.c:674       trace: run_command: GIT_DIR=.git git remote-https origin https://github.com/botmarkes/appai.git
+03:24:59.662783 run-command.c:935       trace: start_command: git remote-https origin https://github.com/botmarkes/appai.git
+03:24:59.719802 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:24:59.734280 git.c:809               trace: exec: git-remote-https origin https://github.com/botmarkes/appai.git
+03:24:59.734280 run-command.c:674       trace: run_command: git-remote-https origin https://github.com/botmarkes/appai.git
+03:24:59.734792 run-command.c:935       trace: start_command: git-remote-https origin https://github.com/botmarkes/appai.git
+03:24:59.811926 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:00.292590 run-command.c:674       trace: run_command: 'git credential-manager get'
+03:25:00.292590 run-command.c:935       trace: start_command: 'C:/Program Files/Git/usr/bin/sh.exe' -c 'git credential-manager get' 'git credential-manager get'
+03:25:00.385084 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:00.399125 git.c:809               trace: exec: git-credential-manager get
+03:25:00.399125 run-command.c:674       trace: run_command: git-credential-manager get
+03:25:00.399125 run-command.c:935       trace: start_command: git-credential-manager get
+03:25:00.577274 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:00.590853 git.c:502               trace: built-in: git config --null --list
+03:25:01.147753 run-command.c:674       trace: run_command: 'git credential-manager store'
+03:25:01.148697 run-command.c:935       trace: start_command: 'C:/Program Files/Git/usr/bin/sh.exe' -c 'git credential-manager store' 'git credential-manager store'
+03:25:01.206215 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:01.219207 git.c:809               trace: exec: git-credential-manager store
+03:25:01.219207 run-command.c:674       trace: run_command: git-credential-manager store
+03:25:01.219207 run-command.c:935       trace: start_command: git-credential-manager store
+03:25:01.346727 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:01.360897 git.c:502               trace: built-in: git config --null --list
+03:25:01.625699 pkt-line.c:85           packet:          git< # service=git-receive-pack
+03:25:01.626707 pkt-line.c:85           packet:          git< 0000
+03:25:01.626707 pkt-line.c:85           packet:          git< 0000000000000000000000000000000000000000 capabilities^{}\0report-status report-status-v2 delete-refs side-band-64k ofs-delta atomic object-format=sha1 quiet agent=github/spokes-receive-pack-acac8763c60f636c44baaf5c3887895cf5f55c30 session-id=DEE1:19FF82:47FB256:5283731:69D4A33C push-options
+03:25:01.626707 pkt-line.c:85           packet:          git< 0000
+03:25:01.627222 run-command.c:674       trace: run_command: .git/hooks/pre-push origin https://github.com/botmarkes/appai.git
+03:25:01.627222 run-command.c:935       trace: start_command: .git/hooks/pre-push origin https://github.com/botmarkes/appai.git
+03:25:01.713029 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:01.729542 git.c:809               trace: exec: git-lfs pre-push origin https://github.com/botmarkes/appai.git
+03:25:01.729542 run-command.c:674       trace: run_command: git-lfs pre-push origin https://github.com/botmarkes/appai.git
+03:25:01.729542 run-command.c:935       trace: start_command: git-lfs pre-push origin https://github.com/botmarkes/appai.git
+03:25:02.014956 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'remote' '-v'
+03:25:02.085902 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'remote'
+03:25:02.126613 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'rev-parse' 'HEAD' '--symbolic-full-name' 'HEAD'
+03:25:02.173451 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'rev-parse' '--git-dir' '--show-toplevel'
+03:25:02.217151 trace git-lfs: exec: git 'config' '--includes' '-l'
+03:25:02.255606 trace git-lfs: exec: git 'rev-parse' '--is-bare-repository'
+03:25:02.292483 trace git-lfs: exec: git 'config' '--includes' '-l' '--blob' ':.lfsconfig'
+03:25:02.335500 trace git-lfs: exec: git 'config' '--includes' '-l' '--blob' 'HEAD:.lfsconfig'
+03:25:02.379233 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'rev-parse' '--git-dir'
+03:25:02.419736 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'remote'
+03:25:02.458116 trace git-lfs: pre-push: refs/heads/main a40ddda60b186e8f72789030f8a447abbcee85af refs/heads/main 0000000000000000000000000000000000000000
+03:25:02.458631 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'show-ref'
+03:25:02.502465 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'ls-remote' '--heads' '-q' 'origin'
+03:25:03.206446 trace git-lfs: creds: git credential fill ("https", "github.com", "")
+03:25:03.206964 trace git-lfs: exec: git 'credential' 'fill'
+03:25:03.773215 trace git-lfs: Filled credentials for https://github.com/botmarkes/appai.git
+03:25:03.773215 trace git-lfs: HTTP: POST https://github.com/botmarkes/appai.git/info/lfs/locks/verify
+03:25:04.217447 trace git-lfs: HTTP: 200
+03:25:04.217447 trace git-lfs: creds: git credential approve ("https", "github.com", "")
+03:25:04.217955 trace git-lfs: exec: git 'credential' 'approve'
+03:25:04.748621 trace git-lfs: HTTP: {"ours":[],"theirs":[],"next_cursor":""}
+
+03:25:04.749148 trace git-lfs: tq: running as batched queue, batch size of 100
+03:25:04.750173 trace git-lfs: run_command: git rev-list --objects --ignore-missing --not --remotes=origin --stdin --
+03:25:04.750173 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'rev-list' '--objects' '--ignore-missing' '--not' '--remotes=origin' '--stdin' '--'
+03:25:04.762428 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'cat-file' '--batch-check'
+03:25:04.775372 trace git-lfs: exec: git '-c' 'filter.lfs.smudge=' '-c' 'filter.lfs.clean=' '-c' 'filter.lfs.process=' '-c' 'filter.lfs.required=false' 'rev-parse' '--git-common-dir'
+03:25:04.843898 trace git-lfs: tq: sending batch of size 72
+03:25:04.844176 trace git-lfs: api: batch 72 files
+03:25:04.844176 trace git-lfs: creds: git credential cache ("https", "github.com", "")
+03:25:04.844176 trace git-lfs: Filled credentials for https://github.com/botmarkes/appai.git
+03:25:04.844176 trace git-lfs: HTTP: POST https://github.com/botmarkes/appai.git/info/lfs/objects/batch
+03:25:05.236949 trace git-lfs: http: decompressed gzipped response
+03:25:05.236949 trace git-lfs: HTTP: 200
+03:25:05.238545 trace git-lfs: HTTP: {"objects":[{"oid":"4be18a279be31a21ba7f20b9410352e80055a676fb82f89998b851f975afab8a","size":210832384},{"oid":"6f02237496ce3d04459539c530521e6ae2aa05dc6e3f669769898e604b8d5dd7","size":26070528},{"oid":"5070de99fbd8a48378543511fb7a072f85bf36f94b4f4e1d420d54be1435d6f1","size":10467680},{"oid":"273e0c34c3511fa793eb8c7a30623218c530c01668640d890a70d8c77a5a9466","size":8398848},{"oid":"7e2f5fb099e9a625298f6d094c4b1ef2d59c295e223fccc9ac52af1fdf789b8f","size":6301277},{"oid":"1df00e64394fa563016ec1885271e4665d5813
+03:25:05.239116 trace git-lfs: HTTP: da5f9d1ce910d71d9a090e5d81","size":5640192},{"oid":"c8e25abd3d45dfb55966a74613258c39b4a83ea2ac77f2f80903499f4d5c03f0","size":4741480},{"oid":"e8ef0c488acde7242b318b7babf6e45297a57ec968abd700f989d6269bf36831","size":3058176},{"oid":"2bc35d18af85b3c7004a6e1e02591f5db4430a2f334f5c4be3c0a0e04837d9ae","size":1620930},{"oid":"b04bec20fed826231af9ba7329cd04227e861e758eb9884ee485d33ae24810ff","size":1611807},{"oid":"76938de8f9377f9dff4672d7f43e233e42bc2053b17e2764115b18f8de47bfa7","size":1569200},{"oid":"436f128f22050ae27323da61321a469de0678def7a4e6d86f9ccad4858724f0a","size":1503600},{"oid":"62b6f656b301bb7b678f809f9eaa2ff64e020211cb1930aebd16cc1222ce2a53","size":1491526},{"oid":"bb19f47ad91101332c37cb7820a527342b705a6e1863f54edb66c032e993061b","size":1449271},{"oid":"b4ada9665be5c9d9fe4254bff291978dfb50c2b22a7149faf9b9c3f470f0d32f","size":1388484},{"oid":"11e4ab3cfa421ea0d4d0971b038a6e7a254094fa6dfe9b8f65fd1572f36bcabb","size":1370481},{"oid":"5dee369e9366bfcc4fc95aec6c58b915933efd72c718d56802e35e8af5a880a0","size"
+03:25:05.239116 trace git-lfs: HTTP: :1341039},{"oid":"92919a8a65e9c344dc10a512ad238d4b3c4f6ab30b05e9515712fd7a2450d0b6","size":1252346},{"oid":"dc27d24e9afd24124abca6dca1a362462851267902fe6493ff3165a1c5aab69f","size":1183448},{"oid":"b5534d58e5624f94f48ed010251d5cf3d0cb5063acca310c4c8c6ee61e50e7a9","size":1105947},{"oid":"447e788b9d36e6219ba1319a0831d4ea1c1e5e90c7db88bd7a6e6845d2a27d44","size":1099996},{"oid":"f2a46c4ee04330ef49f6acc62c26ed7ec57dfe124aa386e08c5b582832c4000e","size":1076101},{"oid":"6b050deccd06de33dfc9abe68dd2e256b0838be7bd91f926c03f4edfc6b32cf6","size":1041368},{"oid":"e67b36698412b94a6d3a63ffc398f74f005471fb1bdbd195e53330cfc8bbb62d","size":1017233},{"oid":"495d6d9570cd7a4d8099968b6f315b80d13719d822cedf6d7c3dc00ae85efb56","size":969338},{"oid":"c0d81e0446bae6d62b496f5268222ad53fe5e6f7325c19bdb7685974967beb3b","size":956225},{"oid":"e6663e25b7380f110166e194eff87257bb25a2a7455037e9e0f33bebeabd1d6e","size":944128},{"oid":"c348b68d8a552f5b7c074d424ecb54ab19aac93e17b61295b36ac10315da5ced","size":943438},{"oid":"3bf33db3a0232d8e7306450254a452b0f731bb6ed2bdd76979d8fafd65416900","size":849479},{"oid":"fe4724f2a788e8902fe4a0419468bf06e556dbbd419cbd38e95a39c7c0acc2d6","size":776865},{"oid":"0369673208ec4758abfed3094e5be0331877fe66af0c1beef6f9d8e7883b769c","size":772317},{"oid":"5f11a5911d63793462087c2950ff86cd1ea2af68b11d306c0dc35f59266b157c","size":755382},{"oid":"6d648211ff3a6801e049c9a3931afaf3007857b2872e55ae11e19849180d19da","size":711093},{"oid":"b16771adf895df173370d3f3e7411545d01d5ffa0bea4f5061a2a1ded9dcefe7","size":708778},{"oid":"501569c5e74285231b41d067e0ea28972ef0ab7b269886485cf1b42cd78cbd1d","size":701137},{"oid":"9ff765a541603297f1c1ad2ddc53d282e30f185b2eda4ea981c84d2127bfd31d","size":698781},{"oid":"abdebceb4dd71f603cea0e9362943ddc4eb4e65fa0ad417f0958121fc5b2660b","size":691249},{"oid":"609f32e921928b33de0f007e7db6f0ff12f411fbbcb85b0596e4f674bcc6d399","size":679853},{"oid":"d22e7666c9c66df8a5bee3b8040a0f9dafe15e9cf908b6712eb5a26812218a93","size":679487},{"oid":"48884f90e800b0b0803ddaa0bbebbea1292bf8e1bb5ee8f035a79371bef7ac2b"
+03:25:05.239116 trace git-lfs: HTTP: ,"size":678665},{"oid":"205ea8cc0b368426f06c533b636a2845e66e3f7932aa6a680645e79de15edff3","size":664148},{"oid":"52426fb8fc82d1ed28797ccb62b7fe14f123cddf011f5d5875b076cdb0c33695","size":662044},{"oid":"06b1bba011530d78f5cd5d38c54f1e96d49dfb97d582112761002d8e99eddff8","size":656128},{"oid":"46a7488ffcb9d7d8b2d9b93ba035ec46fc950dc936a03617ab2606294851c650","size":655698},{"oid":"b8ecd18ce8601686ef64129c77f5307d0c60656d27eede7a23b4f3947647b302","size":655475},{"oid":"fe9ef06fbd137dd08a78661ac242a716e9efba4a2ecb0e8ddaf15b65c524f956","size":654778},{"oid":"fcff3af49b63faf72e07c36240887420a0041f27645bad58c5462c29b471988c","size":646211},{"oid":"0668fe4b1abb52581cbd0068cb9ee71023dc844e2f830e531a6302de24933bbf","size":643823},{"oid":"b727b377a6ccf25952189c59ef175c213dd1e29e896b6b5fdfacd024c711ac93","size":640581},{"oid":"d5370596d47bad2a2c930688e7f67970381e63b3ae37384b77fd0b631eec3725","size":636897},{"oid":"cb445b78fc9c1500a5acaec7eb49e1b36eab8797b82a0257c0e0cdbaf643d6e3","size":636750},{"oid":"fb06883d2e2986f407c2fda6fb9a582d7b3a3d32f8864cb5d6655018f908c20f","size":634809},{"oid":"e3bf553f18a0008dc5ac86e001a0ffb190f885260a7bf06feaf34822f0dde36a","size":625420},{"oid":"3f33e371a8be4ec3946a6cd484d73260abad36c29560773158f03028be444a8b","size":612505},{"oid":"5af99080b311e15a19f9988779a1cdd939a7fb9b98bf093fca324eeb58b39602","size":609653},{"oid":"bf2a7d52d8c061b5f5543e7c4e20b4eac96e65e02a967752af873c3ec30034b2","size":609214},{"oid":"c04f5e2b7f30e8e350feefd6cc45f266dbeacf11837cc774c977bf76e9b403a7","size":598290},{"oid":"3e94e4e0d0ce0c4d0a630540f43c83fe0d898c935f370a0baecf902cd4d04f12","size":591886},{"oid":"e5eddafe1f10905caea4610499067943fb329287fa09fa7cf3ee8bc71670b177","size":587467},{"oid":"11e798ef612a1d22b90450c547998bf0b23ccc4ca5265f27f1924c8b09f22937","size":586053},{"oid":"ca253121434ef430661c30672e1097e6d238e42821585b700776b56977c05d97","size":581663},{"oid":"09d4dd7cbe4eb1b7730a80a3a3cd0606139f4b9647b0a04b49314638680b0a31","size":579373},{"oid":"9b968ef2fb8f21ed334d37fa2136495666107abda481665ed68381faf7b26e2b","size":541891},{"oid":"bfa782c9efae2c9cd2c0214dae1bbb3c259d4d4c38d920b06677b9c4cf4f813d","size":537011},{"oid":"f4bc5203f5954709aa33e9efcac2c3d197ea8b192280d1e30f01b12a416f9312","size":535934},{"oid":"ee6fc979d1fff0c1a4d6bca929691733665c5df7e7a43cc54f1165ea14cffa67","size":530862},{"oid":"cc90ee15962abb35fcc409b854de08b2e640b5aa44c9211be3eafca43917074b","size":504320},{"oid":"8c838a849558a994c524476bf6bc2fab1a36f826f957b9f729261e66f70dcf45","size":403834},{"oid":"aafc61b89748d17fcbc9fecd9844a77be2c584529a81714c98e0c4d453ea9496","size":186658},{"oid":"8b73c024d86912c9e371ee8214222dc077427550839e09c4e4b55b707eef0f0b","size":139341},{"oid":"45d14a4278b1e152b363197401a5604aa5a3cee6512a6b52df978038fa521a0f","size":114781},{"oid":"9b1fbf0c11c520ae714af8aa9af12cfd48503eedecd7398d8992ee94d1b4dc37","size":107520}]}
+03:25:05.240656 trace git-lfs: tq: starting transfer adapter "basic"
+03:25:05.242260 trace git-lfs: filepathfilter: creating pattern ".git" of type gitignore
+03:25:05.242260 trace git-lfs: filepathfilter: creating pattern "**/.git" of type gitignore
+03:25:05.242260 trace git-lfs: filepathfilter: accepting "tmp"
+03:25:05.260163 pkt-line.c:85           packet:          git> refs/heads/main:refs/heads/main
+03:25:05.260163 pkt-line.c:85           packet:          git> 0000
+03:25:05.260163 run-command.c:674       trace: run_command: git send-pack --stateless-rpc --helper-status --thin --no-progress https://github.com/botmarkes/appai.git/ --stdin
+03:25:05.260163 run-command.c:935       trace: start_command: git send-pack --stateless-rpc --helper-status --thin --no-progress https://github.com/botmarkes/appai.git/ --stdin
+03:25:05.275607 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:05.291490 git.c:502               trace: built-in: git send-pack --stateless-rpc --helper-status --thin --no-progress https://github.com/botmarkes/appai.git/ --stdin
+03:25:05.292509 pkt-line.c:85           packet:          git< refs/heads/main:refs/heads/main
+03:25:05.292509 pkt-line.c:85           packet:          git< 0000
+03:25:05.292509 pkt-line.c:85           packet:          git< 0000000000000000000000000000000000000000 capabilities^{}\0report-status report-status-v2 delete-refs side-band-64k ofs-delta atomic object-format=sha1 quiet agent=github/spokes-receive-pack-acac8763c60f636c44baaf5c3887895cf5f55c30 session-id=DEE1:19FF82:47FB256:5283731:69D4A33C push-options
+03:25:05.292509 pkt-line.c:85           packet:          git< 0000
+03:25:05.295579 pkt-line.c:85           packet:          git> 0000000000000000000000000000000000000000 a40ddda60b186e8f72789030f8a447abbcee85af refs/heads/main\0 report-status-v2 side-band-64k quiet object-format=sha1 agent=git/2.53.0.windows.2-Windows
+03:25:05.295579 pkt-line.c:85           packet:          git> 0000
+03:25:05.296081 pkt-line.c:85           packet:          git< 00c10000000000000000000000000000000000000000 a40ddda60b186e8f72789030f8a447abbcee85af refs/heads/main\0 report-status-v2 side-band-64k quiet object-format=sha1 agent=git/2.53.0.windows.2-Windows0000
+03:25:05.296086 run-command.c:674       trace: run_command: git pack-objects --all-progress-implied --revs --stdout --thin --delta-base-offset -q
+03:25:05.296086 run-command.c:935       trace: start_command: git pack-objects --all-progress-implied --revs --stdout --thin --delta-base-offset -q
+03:25:05.310792 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+03:25:05.327917 git.c:502               trace: built-in: git pack-objects --all-progress-implied --revs --stdout --thin --delta-base-offset -q
+03:25:20.848267 pkt-line.c:85           packet:          git< PACK ...
+03:25:31.277103 pkt-line.c:85           packet:          git> 0000
+03:25:32.103356 pkt-line.c:85           packet:     sideband< \2\0
+03:25:33.080330 pkt-line.c:85           packet:     sideband< \2error: Trace: 8273a1b22cc3b9ddc6dadf214dc26332722a9bf156e94eff8deef9cd19c888d0error: See https://gh.io/lfs for more information.error: File resources/app.asar is 184.33 MB; this exceeds GitHub's file size limit of 100.00 MBerror: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.
+remote: error: Trace: 8273a1b22cc3b9ddc6dadf214dc26332722a9bf156e94eff8deef9cd19c888d0        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File resources/app.asar is 184.33 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+03:25:33.080330 pkt-line.c:85           packet:     sideband< \1000eunpack ok
+03:25:33.080330 pkt-line.c:85           packet:     sideband< \10031ng refs/heads/main pre-receive hook declined
+03:25:33.080330 pkt-line.c:85           packet:     sideband< \10000
+03:25:33.080330 pkt-line.c:85           packet:          git< unpack ok
+03:25:33.080330 pkt-line.c:85           packet:     sideband< 0000
+03:25:33.080330 pkt-line.c:85           packet:          git< ng refs/heads/main pre-receive hook declined
+03:25:33.080330 pkt-line.c:85           packet:          git< 0000
+03:25:33.080330 pkt-line.c:85           packet:          git> 0000
+To https://github.com/botmarkes/appai.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/botmarkes/appai.git'
